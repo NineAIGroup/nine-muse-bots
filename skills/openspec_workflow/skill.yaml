@@ -1,0 +1,5 @@
+name: "openspec_workflow"
+title: "OpenSpec Workflow"
+description: "Use the pinned OpenSpec 2.3.0 CLI inside a project for spec-driven changes, within the nine-grok-bots fleet slice rules for each bot."
+category: "Work and knowledge"
+include_in_prompt: false

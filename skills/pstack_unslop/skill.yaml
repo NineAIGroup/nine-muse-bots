@@ -1,0 +1,5 @@
+name: "pstack_unslop"
+title: "pstack Unslop"
+description: "Cut AI writing tells from prose while preserving meaning and tone, for the nine-grok-bots reviewer, writer, and poteto-mode slices."
+category: "Work and knowledge"
+include_in_prompt: false

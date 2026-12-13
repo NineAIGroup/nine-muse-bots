@@ -1,0 +1,5 @@
+name: "pstack_principle_sequence_verifiable_units"
+title: "pstack Principle: Sequence Verifiable Units"
+description: "Break multi-step work into small units that each end in a checkable state, for the nine-grok-bots planner and nine-cow slices."
+category: "Work and knowledge"
+include_in_prompt: false

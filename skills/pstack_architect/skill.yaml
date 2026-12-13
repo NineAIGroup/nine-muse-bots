@@ -1,0 +1,5 @@
+name: "pstack_architect"
+title: "pstack Architect"
+description: "Sketch types, signatures, and module structure before code for the nine-grok-bots architect slice, stopping before implementation."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "pstack_interrogate"
+title: "pstack Interrogate"
+description: "Run an adversarial review where only findings proven by a run survive, for the nine-grok-bots reviewer slice when the artifact calls for it."
+category: "Work and knowledge"
+include_in_prompt: false

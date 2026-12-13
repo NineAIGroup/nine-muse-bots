@@ -1,0 +1,5 @@
+name: "pstack_make_bot_ui"
+title: "pstack Make Bot UI (Muse adaptation)"
+description: "Build a clickable bot UI in Muse terms for the nine-grok-bots designer slice, replacing the Grok webhook routine with a Muse space and side chat messages."
+category: "Work and knowledge"
+include_in_prompt: false

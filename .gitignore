@@ -1,0 +1,21 @@
+# Secrets and local state — never commit
+.env
+*.env*
+credentials*
+*secret*
+*.pem
+*.key
+id_rsa*
+.linear/
+linear-bot-auth/
+
+# Local fleet mapping with real chat ids (created at setup from templates/mapping.md)
+mapping.md
+
+# Muse snapshot sync records
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
+
+# OS / editor
+.DS_Store
+*.swp

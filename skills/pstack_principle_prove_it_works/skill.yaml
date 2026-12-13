@@ -1,0 +1,5 @@
+name: "pstack_principle_prove_it_works"
+title: "pstack Principle: Prove It Works"
+description: "Verify a finished task or claim against the real artifact instead of a proxy or self-report, for the nine-grok-bots fleet slices that name this pstack principle."
+category: "Work and knowledge"
+include_in_prompt: false

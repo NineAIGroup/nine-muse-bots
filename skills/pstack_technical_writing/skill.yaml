@@ -1,0 +1,5 @@
+name: "pstack_technical_writing"
+title: "pstack Technical Writing"
+description: "Write layered technical documents a tired engineer understands on first read, for the nine-grok-bots writer slice."
+category: "Work and knowledge"
+include_in_prompt: false
