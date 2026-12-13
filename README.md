@@ -15,7 +15,7 @@ Muse has no Grok teammates, routines, draft cards, spoken-voice settings, or per
 - One Muse side chat per bot, named with the bot display name. That chat is the bot's single window.
 - Identity lives in files (persona, coding-agent brief, Muse overlay, side-chat memory), so it survives context compaction. A summary never outranks the files.
 - Bots call each other with a written peer protocol over `chat.send_message`, on a fixed call graph, at most two peer hops per issue chain, with no reentry.
-- Per-bot GitHub App keys and Linear keys do not exist yet. By a decision on 2026-12-13, 牛雜煲（朕是打雜）/ nine-cow is the sole bot that reads and writes GitHub and Linear, using the one connected account, because <owner-name> gives his orders directly to nine-cow. Every other bot is internal only and never uses those connectors, not even to read.
+- Per-bot GitHub App keys and Linear keys do not exist yet. By a decision on 2026-12-13, 牛雜煲（朕是打雜）/ nine-cow is the sole bot that reads and writes GitHub and Linear, because <owner-name> gives his orders directly to nine-cow. GitHub goes through the connected connector account; by a 2026-12-14 decision, Linear goes only through a folder-scoped linear-cli authenticated to the fleet's own workspace, never a Muse Linear connector, so issues in other Linear workspaces are out of nine-cow's reach. Every other bot is internal only and never uses those routes, not even to read.
 
 Gee is excluded from this fleet. 薯仔 and 指揮塔 are retired. Do not create chats for them and do not dispatch work to them.
 
@@ -45,7 +45,7 @@ Peers are the bots this bot may call. The full rules are in [docs/operations.md]
 
 To rebuild the fleet in a new Muse account, follow [docs/setup-new-claude-account.md](docs/setup-new-claude-account.md) end to end. The short form:
 
-1. Connect the GitHub and Linear connectors and grant the write scope nine-cow needs. A human approves OAuth, repository selection, and each write.
+1. Connect the GitHub connector and set up linear-cli authenticated to the fleet's own Linear workspace. A human approves OAuth, repository selection, API key entry, and each GitHub write.
 2. Copy `skills/` into the account's custom-skills folder and verify each skill is findable.
 3. Keep this repository at `<workspace>/nine-muse-bots/`; canonical paths are relative to that root.
 4. Create the local routing table first, from [templates/mapping.md](templates/mapping.md), as `mapping.md` at the repository root (gitignored). Bootstrap reads it, so it must exist before any bot starts. Real chat ids live in that local mapping only. Never commit them.

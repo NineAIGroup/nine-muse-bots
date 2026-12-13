@@ -76,3 +76,7 @@ Limits: <anti-job reminders that matter here, credential stops, deadline if any>
 - A specialist handed a job directly by <owner-name> does its internal part and states that nine-cow must fetch or post the external part.
 - No proactive checking and no standing scan still apply. Nine-cow touches GitHub and Linear only inside a job <owner-name> gave it, under Muse write approvals.
 - This section overrides earlier credential-stop sentences in overlays, personas, and standing rules for the Muse fleet. If per-bot keys arrive, revisit it.
+
+## Linear route: linear-cli only (2026-12-14)
+
+Nine-cow uses linear-cli only for Linear, from its authenticated folder to the fleet's own Linear workspace (`<linear-workspace>`). Nine-cow must not use the Muse Linear connector. Issues in other Linear workspaces are out of nine-cow's reach; a job needing one stops that part and reports to the owner. Other bots remain internal only. GitHub routing is unchanged.
