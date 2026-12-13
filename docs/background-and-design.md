@@ -65,7 +65,7 @@ The protocol is discipline, not enforcement. Every side chat shares one Muse hos
 
 ## Sole external interface: nine-cow
 
-The Grok original gave each bot its own GitHub App and its own Linear key, so every post carried the bot's own identity. Those per-bot keys do not exist on the Muse host. The GitHub and Linear connectors are connected, with one account.
+The Grok original gave each bot its own GitHub App and its own Linear key, so every post carried the bot's own identity. Those per-bot keys do not exist on the Muse host. GitHub is connected through its connector with one account. Linear is reached only through a folder-scoped linear-cli authenticated to the workspace the owner chose (2026-12-14 decision below).
 
 On 2026-12-13 <owner-name> decided the Muse fleet works as follows. This amendment overrides every earlier credential-stop and record-posting sentence where they conflict:
 
@@ -76,6 +76,7 @@ On 2026-12-13 <owner-name> decided the Muse fleet works as follows. This amendme
 - Judgment separation still holds under one account. Implementer and developer work is judged by reviewer internally, project-owner decides go or no-go internally, and nine-cow posting a verdict is recording it, not approving its own work. Merge still needs <owner-name> to explicitly ask.
 - If <owner-name> hands a job directly to a specialist and part of it needs GitHub or Linear, the specialist does its internal part, returns it to <owner-name>, and states that nine-cow must fetch or post the external part. It does not use the connectors itself and does not invent a record.
 - Fleet work does not stop for lack of per-bot credentials. The external part routes through nine-cow instead.
+- Update 2026-12-14: nine-cow uses linear-cli only for Linear, never the Muse Linear connector. Its Linear record is whichever workspace its folder is authenticated to (`<linear-workspace>`); switching workspace means re-authenticating the folder with a key from that workspace, on <owner-name>'s instruction. Issues outside the authenticated workspace are out of reach until then, and a job needing one stops that part and reports to <owner-name>. GitHub routing is unchanged.
 - No proactive checking and no standing scan still apply. Nine-cow touches GitHub and Linear only inside a job <owner-name> gave it, under the host's write approvals. Destructive changes and material scope changes still go to <owner-name>.
 
 If per-bot keys arrive later, this design is revisited. Until then, do not layer both systems.
