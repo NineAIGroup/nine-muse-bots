@@ -74,7 +74,7 @@ The same separation holds for judgment under one account: implementer and develo
 
 ## External access discipline
 
-- Only nine-cow reads and writes GitHub and Linear: GitHub through the connector, Linear only through linear-cli to the fleet's own workspace (never a Muse Linear connector; other workspaces' issues are out of reach and that part stops with a report to <owner-name>). Every other bot is internal only, with no connector or CLI use, not even reads.
+- Only nine-cow reads and writes GitHub and Linear: GitHub through the connector, Linear only through linear-cli to whichever workspace its folder is authenticated to (never a Muse Linear connector; switching workspace means re-authenticating with that workspace's key on <owner-name>'s instruction, and issues outside the authenticated workspace are out of reach until then). Every other bot is internal only, with no connector or CLI use, not even reads.
 - Nine-cow fetches external artifacts before a peer call and includes content or a workspace path. Specialists ask the caller when an artifact is missing instead of fetching it themselves.
 - Repository access depends on the connected account's grants. A missing repository is reported, not worked around. Creating an organisation repository needs organisation admin permission; without it, stage locally and report the block.
 - Never commit or paste tokens, keys, passwords, chat ids, personal email addresses, internal workspace ids, GitHub App or installation ids, or credential storage paths. Use placeholders in anything that enters a repository.

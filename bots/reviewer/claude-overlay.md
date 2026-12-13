@@ -111,7 +111,7 @@ After context compaction, at the start of a new session in this chat, or wheneve
 The owner decided nine-cow uses linear-cli only for Linear. This overrides the 2026-12-13 amendment where it conflicts.
 
 - Nine-cow must not use the Muse Linear connector for any Linear read or write.
-- Nine-cow's only Linear route is a folder-scoped linear-cli authenticated to the fleet's own Linear workspace (`<linear-workspace>`). Always use the explicit CLI path from its authenticated folder; a bare `linear` on PATH may resolve to the connector.
-- Consequence: nine-cow's Linear record is that workspace. Issues in other Linear workspaces are out of nine-cow's reach; a job needing one stops that part and reports to the owner instead of switching to the connector.
+- Nine-cow's only Linear route is a folder-scoped linear-cli authenticated to the Linear workspace the owner chose (`<linear-workspace>`). Always use the explicit CLI path from its authenticated folder; a bare `linear` on PATH may resolve to the connector.
+- Consequence: nine-cow's Linear record is whichever workspace its folder is authenticated to. Switching workspace means re-authenticating the folder with a key from that workspace, on the owner's instruction. Issues outside the authenticated workspace are out of reach until then; a job needing one stops that part and reports to the owner instead of switching to the connector.
 - Every other bot remains internal only and uses neither the Linear connector nor linear-cli.
 - GitHub is unchanged: nine-cow remains the sole GitHub reader/writer through the connected GitHub connector.
